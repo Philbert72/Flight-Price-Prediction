@@ -32,14 +32,6 @@ The model demonstrates excellent generalization between training and testing dat
     * `Scikit-Learn` (Machine Learning & Preprocessing)
     * `Seaborn` & `Matplotlib` (Data Visualization)
 
-## 📁 Repository Structure
-```text
-├── images/                   # Visualizations (EDA & Model Results)
-├── flight-price-prediction.ipynb # Main Jupyter Notebook
-├── requirements.txt          # Python dependencies
-└── README.md                 # Project Documentation
-```
-
 ## ⚙️ How to Run
 1.  **Clone the repo:**
     ```bash
